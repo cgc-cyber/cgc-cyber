@@ -1,6 +1,6 @@
 # Hi, I'm Çınar 👋
 
-Electrical and electronics engineer by day, builder of tools, mods and side projects after hours. Based in İzmir, Türkiye.
+Electrical and electronics engineer by day, builder of tools and side projects after hours. Based in İzmir, Türkiye.
 
 **At work:** commissioning, PLC/HMI automation, electrical design and quality in automotive manufacturing; solar (PV) analysis and AI-assisted automation as a freelance engineer.
 
@@ -16,7 +16,7 @@ Electrical and electronics engineer by day, builder of tools, mods and side proj
 | [Job Market Learning Matrix](https://github.com/cgc-cyber/job-market-learning-matrix) | Compares skills with market demand and shows what to learn next | Running |
 | [Digital Visibility Analytics](https://github.com/cgc-cyber/digital-visibility-analytics) | Measures how visible a business is online | In development |
 
-**After hours:** electronic music, strategy games and game modding.
+**After hours:** electronic music (learning mastering as a beginner) · strategy games · next on the list: trying out Valheim modding
 
 Source code is kept private. · [LinkedIn](https://www.linkedin.com/in/cinar-gurcinar/)
 
@@ -24,7 +24,7 @@ Source code is kept private. · [LinkedIn](https://www.linkedin.com/in/cinar-gur
 
 ### 🇹🇷 Türkçe
 
-Gündüz elektrik-elektronik mühendisi, mesai sonrası araç, mod ve kişisel proje geliştiren biri. İzmir'de yaşıyorum.
+Gündüz elektrik-elektronik mühendisi, mesai sonrası araç ve kişisel proje geliştiren biri. İzmir'de yaşıyorum.
 
 **İşte:** Otomotiv üretiminde devreye alma, PLC/HMI otomasyonu, elektrik tasarım ve kalite; serbest mühendis olarak güneş enerjisi (GES) analizi ve yapay zeka destekli otomasyon.
 
@@ -40,6 +40,6 @@ Gündüz elektrik-elektronik mühendisi, mesai sonrası araç, mod ve kişisel p
 | [Öğrenim Matrisi](https://github.com/cgc-cyber/job-market-learning-matrix) | Yetkinlikleri piyasa talebiyle karşılaştırır, sırada ne öğrenileceğini gösterir | Çalışıyor |
 | [Dijital Görünürlük Analizi](https://github.com/cgc-cyber/digital-visibility-analytics) | Bir işletmenin çevrimiçi görünürlüğünü ölçer | Geliştiriliyor |
 
-**Mesai sonrası:** elektronik müzik, strateji oyunları ve oyun modlama.
+**Mesai sonrası:** elektronik müzik (mastering'i acemi olarak öğreniyorum) · strateji oyunları · sırada: Valheim'de mod denemesi
 
 Kaynak kodu gizli tutuluyor.
