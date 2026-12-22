@@ -1,24 +1,45 @@
-# Çınar GÜRÇINAR
+# Hi, I'm Çınar 👋
 
-**Electrical and Electronics Engineer** · İzmir, Türkiye
+Electrical and electronics engineer by day, builder of tools, mods and side projects after hours. Based in İzmir, Türkiye.
 
-Commissioning, PLC/HMI automation and quality in automotive manufacturing; PV efficiency analysis and AI-assisted engineering tools as a freelance project engineer.
+**At work:** commissioning, PLC/HMI automation, electrical design and quality in automotive manufacturing; solar (PV) analysis and AI-assisted automation as a freelance engineer.
 
-### Focus areas
-Commissioning · PLC/HMI automation · Electrical design · Quality and continuous improvement · PV (solar) analysis · AI-assisted automation
+**Engineering tools:** Siemens TIA Portal · Mitsubishi PLC · EPLAN · AutoCAD · SolidWorks · MATLAB / Simulink · SAP · MS Project · Power BI
 
-### Projects
-| Project | Purpose | Status |
+**Code and AI:** Python · Rust · Node.js · Git · LLM / RAG · Ollama
+
+**Side projects**
+| Project | What it does | Status |
 |---|---|---|
-| [PLC Virtual Commissioning and Automation Engineering Platform](https://github.com/cgc-cyber/plc-virtual-commissioning-platform) | Testing PLC logic and fault scenarios in a virtual environment before site commissioning | Design |
-| [Electrical Contracting Quantity Take-off and Design Calculation Platform](https://github.com/cgc-cyber/electrical-contracting-takeoff-platform) | Quantity take-off, cost estimates and design calculations for electrical contracting work | Design |
-| [Job Market Analytics and Learning Matrix System](https://github.com/cgc-cyber/job-market-learning-matrix) | Comparing personal skills with market demand and producing a learning matrix | Running |
-| [Digital Visibility and Customer Analytics Tool](https://github.com/cgc-cyber/digital-visibility-analytics) | Measuring the digital visibility of businesses and segmenting target customers | In development |
+| [PLC Virtual Commissioning Platform](https://github.com/cgc-cyber/plc-virtual-commissioning-platform) | Tests PLC logic in a virtual environment before going on site | Design |
+| [Electrical Contracting Take-off Platform](https://github.com/cgc-cyber/electrical-contracting-takeoff-platform) | Quantity take-off, cost estimates and design calculations for electrical contracting | Design |
+| [Job Market Learning Matrix](https://github.com/cgc-cyber/job-market-learning-matrix) | Compares skills with market demand and shows what to learn next | Running |
+| [Digital Visibility Analytics](https://github.com/cgc-cyber/digital-visibility-analytics) | Measures how visible a business is online | In development |
 
-Source code is kept private. Project details are available on request.
+**After hours:** electronic music, strategy games and game modding.
 
-### Tools
-Siemens TIA Portal · EPLAN · AutoCAD · Python · Rust · Node.js · LLM / RAG · Power BI · SAP · MS Project
+Source code is kept private. · [LinkedIn](https://www.linkedin.com/in/cinar-gurcinar/)
 
-### Contact
-[LinkedIn](https://www.linkedin.com/in/cinar-gurcinar/)
+---
+
+### 🇹🇷 Türkçe
+
+Gündüz elektrik-elektronik mühendisi, mesai sonrası araç, mod ve kişisel proje geliştiren biri. İzmir'de yaşıyorum.
+
+**İşte:** Otomotiv üretiminde devreye alma, PLC/HMI otomasyonu, elektrik tasarım ve kalite; serbest mühendis olarak güneş enerjisi (GES) analizi ve yapay zeka destekli otomasyon.
+
+**Mühendislik programları:** Siemens TIA Portal · Mitsubishi PLC · EPLAN · AutoCAD · SolidWorks · MATLAB / Simulink · SAP · MS Project · Power BI
+
+**Kod ve yapay zeka:** Python · Rust · Node.js · Git · LLM / RAG · Ollama
+
+**Kişisel projeler**
+| Proje | Ne işe yarar | Durum |
+|---|---|---|
+| [PLC Sanal Devreye Alma Platformu](https://github.com/cgc-cyber/plc-virtual-commissioning-platform) | PLC programını sahaya çıkmadan sanal ortamda test eder | Tasarım |
+| [Elektrik Taahhüt Keşif-Metraj Platformu](https://github.com/cgc-cyber/electrical-contracting-takeoff-platform) | Elektrik taahhüt işlerinde metraj, keşif ve proje hesapları | Tasarım |
+| [Öğrenim Matrisi](https://github.com/cgc-cyber/job-market-learning-matrix) | Yetkinlikleri piyasa talebiyle karşılaştırır, sırada ne öğrenileceğini gösterir | Çalışıyor |
+| [Dijital Görünürlük Analizi](https://github.com/cgc-cyber/digital-visibility-analytics) | Bir işletmenin çevrimiçi görünürlüğünü ölçer | Geliştiriliyor |
+
+**Mesai sonrası:** elektronik müzik, strateji oyunları ve oyun modlama.
+
+Kaynak kodu gizli tutuluyor.
